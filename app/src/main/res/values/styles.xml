@@ -1,0 +1,1 @@
+<resources><style name="Theme.RcCar" parent="android:style/Theme.Material.NoActionBar"><item name="android:fontFamily">sans</item><item name="android:windowFullscreen">true</item><item name="android:colorAccent">#36D2A5</item><item name="android:navigationBarColor">#030A07</item></style></resources>
